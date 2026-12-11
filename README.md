@@ -18,6 +18,9 @@
 <p align="center">
     <img src="https://github.com/user-attachments/assets/79e65d7d-c2a3-4291-ba7e-5edf61dcac45" width="3%" />
     Pony Town's 𝙀𝙉𝙂𝙇𝘼𝙉𝘿 at <a href="https://github.com/pt-walk-of-fame" target="_blank">Pony Town Walk of Fame</a>
+    <br>
+    <img src="https://github.com/user-attachments/assets/79e65d7d-c2a3-4291-ba7e-5edf61dcac45" width="3%" />
+    Pony Town's 𝙏𝙃𝙀 𝙐𝙉𝙄𝙏𝙀𝘿 𝙆𝙄𝙉𝙂𝘿𝙊𝙈 at <a href="https://github.com/pt-fandom" target="_blank">Pony Town Walk of Fame</a>
 </p>
 </p>
 </br>
